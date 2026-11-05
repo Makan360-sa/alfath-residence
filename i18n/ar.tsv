@@ -6,8 +6,8 @@
 # Rebuild the Arabic page after editing:  bash i18n/build-ar.sh
 #
 # ---------- head / meta ----------
-Al Fath Residence — Apartments in Madinah	الفتح ريزيدنس — شقق سكنية في المدينة المنورة
-Al Fath Residence — 32 residences in Madinah's Al Fath district, two minutes from Masjid Al Fath and minutes from the Prophet's Mosque. Explore floor plans in 3D and register your interest.	الفتح ريزيدنس — 32 وحدة سكنية في حي الفتح بالمدينة المنورة، على بعد دقيقتين من مسجد الفتح ودقائق من المسجد النبوي. استكشف المخططات بتقنية ثلاثية الأبعاد وسجّل اهتمامك.
+Al Fath Residence — Apartments in Madinah	مشروع الفتح السكني — شقق للبيع في المدينة المنورة
+Al Fath Residence — 32 residences in Madinah's Al Fath district, two minutes from Masjid Al Fath and minutes from the Prophet's Mosque. Explore floor plans in 3D and register your interest.	مشروع الفتح السكني — 32 وحدة سكنية في حي الفتح بالمدينة المنورة، على بعد دقيقتين من مسجد الفتح ودقائق من المسجد النبوي. استكشف المخططات بتقنية ثلاثية الأبعاد وسجّل اهتمامك.
 A Place Where Your Soul Calls Home. Minutes from the Prophet's Mosque.	مكانٌ تناديه روحك بيتاً. على بعد دقائق من المسجد النبوي.
 Residential apartments in the Al Fath district of Madinah, minutes from the Prophet's Mosque.	شقق سكنية في حي الفتح بالمدينة المنورة، على بعد دقائق من المسجد النبوي.
 <meta property="og:locale" content="en">	<meta property="og:locale" content="ar">
@@ -35,7 +35,7 @@ title="Unmute"	title="تشغيل الصوت"
 # ---------- about ----------
 <div class="eyebrow">About the Residence</div>	<div class="eyebrow">عن المشروع</div>
 A modern home, close enough to walk to every prayer.	بيتٌ عصري، قريبٌ بما يكفي للمشي إلى كل صلاة.
-Al Fath Residence was built for the rhythm of life in Madinah. Set in the Al Fath district, it places you a short walk from Masjid Al Fath and minutes from the Prophet&rsquo;s Mosque, so the day can move gently between rest and worship.	بُني الفتح ريزيدنس على إيقاع الحياة في المدينة المنورة. يقع في حي الفتح على بُعد خطوات من مسجد الفتح ودقائق من المسجد النبوي، ليمضي يومك بهدوء بين الراحة والعبادة.
+Al Fath Residence was built for the rhythm of life in Madinah. Set in the Al Fath district, it places you a short walk from Masjid Al Fath and minutes from the Prophet&rsquo;s Mosque, so the day can move gently between rest and worship.	بُني مشروع الفتح السكني على إيقاع الحياة في المدينة المنورة. يقع في حي الفتح على بُعد خطوات من مسجد الفتح ودقائق من المسجد النبوي، ليمضي يومك بهدوء بين الراحة والعبادة.
 It is made for families and returning pilgrims who want a home of their own in the city &mdash; more space and privacy than a hotel room, in a building designed to be lived in for years, not nights.	صُمّم للعائلات ولزوّار المدينة العائدين ممن يريدون بيتاً خاصاً بهم — مساحة وخصوصية أكبر من غرفة فندقية، في مبنى مُعدّ للسكن سنوات لا ليالٍ.
 &ldquo;Where every day begins close to what matters.&rdquo;	&rdquo;حيث يبدأ كل يوم قريباً مما يهم.&ldquo;
 <b>20 min</b><span>Walk to the Haram</span><small>10 min drive</small>	<b>20 دقيقة</b><span>مشياً إلى الحرم</span><small>10 دقائق بالسيارة</small>
@@ -71,7 +71,7 @@ alt="Basement parking plan"	alt="مخطط مواقف القبو"
 <div class="eyebrow" style="color:#DCE8F2">Al Fath, Madinah</div>	<div class="eyebrow" style="color:#DCE8F2">حي الفتح، المدينة المنورة</div>
 Minutes from where it all began.	على بعد دقائق من حيث بدأ كل شيء.
 The Prophet&rsquo;s Mosque, Quba, Al-Qiblatayn, Uhud &mdash; every holy site in Madinah within a short drive. Select a place to see it on the map.	المسجد النبوي، وقباء، والقبلتين، وأُحد — كل المعالم المقدسة في المدينة على مسافة قصيرة. اختر موقعاً لعرضه على الخريطة.
-aria-label="Map of Al Fath Residence and the holy sites of Madinah"	aria-label="خريطة الفتح ريزيدنس والمعالم المقدسة في المدينة المنورة"
+aria-label="Map of Al Fath Residence and the holy sites of Madinah"	aria-label="خريطة مشروع الفتح السكني والمعالم المقدسة في المدينة المنورة"
 #
 # map site names: swap so Arabic is primary and English becomes the subtitle
 {n:'The Prophet’s Mosque', ar:'المسجد النبوي'	{n:'المسجد النبوي', ar:'The Prophet’s Mosque'
@@ -85,9 +85,9 @@ aria-label="Map of Al Fath Residence and the holy sites of Madinah"	aria-label="
 {n:'Masjid Al-Jumu’ah', ar:'مسجد الجمعة'	{n:'مسجد الجمعة', ar:'Masjid Al-Jumu’ah'
 {n:'Miqat Dhul Hulayfah', ar:'مسجد الميقات'	{n:'مسجد الميقات (ذو الحليفة)', ar:'Miqat Dhul Hulayfah'
 {n:'Dr Soliman Fakeeh Hospital', ar:'مستشفى د. سليمان فقيه'	{n:'مستشفى د. سليمان فقيه', ar:'Dr Soliman Fakeeh Hospital'
-<b>Al Fath Residence</b>Al Fath District, Madinah	<b>الفتح ريزيدنس</b>حي الفتح، المدينة المنورة
+<b>Al Fath Residence</b>Al Fath District, Madinah	<b>مشروع الفتح السكني</b>حي الفتح، المدينة المنورة
 ' km &middot; ~'+s.min+' min drive'	' كم · ~'+s.min+(s.min===2?' دقيقتان':s.min<=10?' دقائق':' دقيقة')+' بالسيارة'
-<b>Al Fath Residence</b><small>Al Fath District &middot; Madinah</small></span><em>Home</em>	<b>الفتح ريزيدنس</b><small>حي الفتح · المدينة المنورة</small></span><em>المشروع</em>
+<b>Al Fath Residence</b><small>Al Fath District &middot; Madinah</small></span><em>Home</em>	<b>مشروع الفتح السكني</b><small>حي الفتح · المدينة المنورة</small></span><em>المشروع</em>
 ' km</small></span><em>~'+s.min+' min</em>	' كم</small></span><em>~'+s.min+(s.min===2?' دقيقتان':s.min<=10?' دقائق':' دقيقة')+'</em>
 #
 # ---------- gallery ----------
@@ -116,7 +116,7 @@ Leave your details below and our sales team will be in touch with pricing and av
 >Send message</button>	>إرسال الرسالة</button>
 'Send message'	'إرسال الرسالة'
 Your message has been sent. Our team will be in touch shortly.	تم إرسال رسالتك. سيتواصل معك فريقنا قريباً.
-Prefer to read first? <a href="assets/Al-Fath-Residence-Brochure.pdf" download>Download the brochure (PDF)</a>	تفضّل الاطلاع أولاً؟ <a href="assets/Al-Fath-Residence-Brochure.pdf" download>حمّل الكتيّب (PDF)</a>
+Prefer to read first? <a href="assets/Alfath-Residence-Brochure-EN.pdf" download="Alfath Residence Brochure.pdf">Download the brochure (PDF)</a>	تفضّل الاطلاع أولاً؟ <a href="assets/Alfath-Residence-Brochure-EN.pdf" download="Alfath Residence Brochure.pdf">حمّل الكتيّب (PDF)</a>
 #
 # ---------- form fields (shared by both forms) ----------
 First name <i>*</i>	الاسم الأول <i>*</i>
@@ -150,13 +150,13 @@ aria-label="Close"	aria-label="إغلاق"
 A Place Where Your Soul Calls Home &mdash; minutes from the Prophet&rsquo;s Mosque.	مكانٌ تناديه روحك بيتاً — على بعد دقائق من المسجد النبوي.
 <h5>Explore</h5>	<h5>استكشف</h5>
 <a href="#plans">Floor Plans</a>	<a href="#plans">المخططات</a>
-download>Brochure (PDF)</a>	download>الكتيّب (PDF)</a>
+download="Alfath Residence Brochure.pdf">Brochure (PDF)</a>	download="Alfath Residence Brochure.pdf">الكتيّب (PDF)</a>
 <h5>Contact</h5>	<h5>تواصل</h5>
 <span>Al Fath District, Madinah,<br>Kingdom of Saudi Arabia</span>	<span>حي الفتح، المدينة المنورة،<br>المملكة العربية السعودية</span>
 <h5>Legal</h5>	<h5>قانوني</h5>
 >Privacy Policy</a>	>سياسة الخصوصية</a>
 >Terms</a>	>الشروط والأحكام</a>
-&copy; 2026 Al Fath Residence. All rights reserved.	&copy; 2026 الفتح ريزيدنس. جميع الحقوق محفوظة.
+&copy; 2026 Al Fath Residence. All rights reserved.	&copy; 2026 مشروع الفتح السكني. جميع الحقوق محفوظة.
 <span>Madinah &middot; Saudi Arabia</span>	<span>المدينة المنورة · المملكة العربية السعودية</span>
 #
 # ---------- javascript strings ----------
@@ -184,7 +184,7 @@ p.area + ' sqm'	p.area + ' م²'
 'Sorry — we could not send that ('	'تعذّر الإرسال ('
 '). Please email info@alfathresidence.com instead.'	'). يرجى مراسلتنا على info@alfathresidence.com'
 'Your details were captured, but delivery is not configured yet — no email was sent. Add a Web3Forms access key to enable it.'	'تم استلام بياناتك، لكن الإرسال غير مُفعّل بعد — لم يُرسل أي بريد.'
-subject: 'Al Fath Residence — new enquiry'	subject: 'الفتح ريزيدنس — استفسار جديد (عربي)'
+subject: 'Al Fath Residence — new enquiry'	subject: 'مشروع الفتح السكني — استفسار جديد (عربي)'
 #
 # ---------- country list ----------
 # Each entry is "Name|diallingCode," inside the COUNTRIES string; the dial code makes
