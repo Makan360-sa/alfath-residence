@@ -20,6 +20,10 @@
   Cache-Control: public, max-age=31536000, immutable
 /assets/hero-r6-m-av1.mp4
   Cache-Control: public, max-age=31536000, immutable
+/assets/hero-r6-hevc.mp4
+  Cache-Control: public, max-age=31536000, immutable
+/assets/hero-r6-m-hevc.mp4
+  Cache-Control: public, max-age=31536000, immutable
 
 # Script + brochure can change between deploys: revalidate hourly, so a new
 # brochure reaches returning visitors within the hour instead of in a month.

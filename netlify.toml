@@ -2,3 +2,8 @@
 # The repository holds the whole project; only site/ is served to visitors.
 [build]
   publish = "site"
+
+  # Every production deploy costs 15 Netlify credits. Skip the deploy when a commit
+  # does not touch what visitors get (e.g. ad creatives, brochure sources, notes).
+  # Netlify skips the build when this command exits 0, i.e. when nothing differs.
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- site/ netlify.toml"

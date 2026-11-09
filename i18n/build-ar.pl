@@ -34,6 +34,7 @@ open(my $t, '<:encoding(UTF-8)', $tsv) or die "cannot read $tsv: $!";
 my (@missing, $applied);
 while (my $line = <$t>) {
   chomp $line;
+  $line =~ s/\r$//;   # ar.tsv may have Windows line endings; a stray \r inside a JS string breaks the page
   next if $line =~ /^\s*#/ || $line !~ /\S/;
   my ($from, $to) = split(/\t/, $line, 2);
   next unless defined $to;

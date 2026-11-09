@@ -320,20 +320,34 @@
 <script>
 (function(){
   var v=document.getElementById('heroVid');
-  // The source starts empty so the browser cannot begin fetching the 28 MB desktop
-  // file before we know the screen size. Pick one, then load it — mobile fetches only
-  // its own 12 MB file instead of aborting a partial desktop download first.
+  // The source starts empty so nothing downloads until we have picked exactly one file.
   var s=v.querySelector('source');
+  var b=document.getElementById('heroMute');
+  // Visitors on Data Saver or a 2G-class connection keep the still poster and skip the
+  // video entirely; the mute button would do nothing for them, so it is hidden.
+  var c=navigator.connection||{};
+  var lite = !!(c.saveData || /(^|-)2g$/.test(c.effectiveType||''));
+  if(lite) b.style.display='none';
   // innerWidth can read 0 in some embedded/pre-layout contexts; fall back rather than
   // hand a large screen the low-resolution file.
   var w = window.innerWidth || screen.width || 1280;
-  // AV1 is about half the size of H.264 at the same quality; browsers that cannot
-  // decode it (older Safari and iPhones) get the H.264 file instead.
-  var av1 = !!(v.canPlayType && v.canPlayType('video/mp4; codecs="av01.0.08M.08"') === 'probably');
-  s.src = 'assets/hero-r6' + (w<=860 ? '-m' : '') + (av1 ? '-av1' : '') + '.mp4';
-  v.load();
-  var p=v.play&&v.play();if(p&&p.catch)p.catch(function(){});
-  var b=document.getElementById('heroMute'),im=document.getElementById('icoMuted'),is=document.getElementById('icoSound');
+  var base = 'assets/hero-r6' + (w<=860 ? '-m' : '');
+  // Smallest file the browser can play: AV1 (Chrome, Edge, Firefox, newest Apple devices),
+  // then HEVC (Safari and iPhones, about half the size of H.264), then H.264 for the rest.
+  var can=function(t){return v.canPlayType?v.canPlayType(t):'';};
+  var ext = can('video/mp4; codecs="av01.0.08M.08"')==='probably' ? '-av1'
+          : can('video/mp4; codecs="hvc1.1.6.L120.90"') ? '-hevc' : '';
+  function go(){ v.load(); var p=v.play&&v.play();if(p&&p.catch)p.catch(function(){}); }
+  // If a browser claims a codec it then cannot decode, fall back to H.264 once.
+  // (Listen on the video, not the empty <source>: that fires its own error while the page parses.)
+  v.addEventListener('error',function(){ if(ext){ ext=''; v.src=base+'.mp4'; go(); } });
+  function start(){ if(s.parentNode) s.parentNode.removeChild(s); v.src = base + ext + '.mp4'; go(); }
+  // Ad clicks often open in a background tab; wait until the page is actually seen.
+  if(lite){}
+  else if(document.visibilityState==='hidden'){
+    document.addEventListener('visibilitychange',function f(){ if(document.visibilityState!=='hidden'){ document.removeEventListener('visibilitychange',f); start(); } });
+  } else start();
+  var im=document.getElementById('icoMuted'),is=document.getElementById('icoSound');
   b.addEventListener('click',function(){v.muted=!v.muted;im.style.display=v.muted?'':'none';is.style.display=v.muted?'none':'';b.setAttribute('aria-label',v.muted?'Unmute video':'Mute video');if(!v.muted){var q=v.play();if(q&&q.catch)q.catch(function(){});}});
   if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var q=v.play();if(q&&q.catch)q.catch(function(){});}else v.pause();});},{threshold:0.05}).observe(v);}
   var nav=document.getElementById('nav');function onScroll(){if(window.scrollY>60)nav.classList.add('scrolled');else nav.classList.remove('scrolled');}onScroll();window.addEventListener('scroll',onScroll,{passive:true});
