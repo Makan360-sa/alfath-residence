@@ -6,4 +6,6 @@
   # Every production deploy costs 15 Netlify credits. Skip the deploy when a commit
   # does not touch what visitors get (e.g. ad creatives, brochure sources, notes).
   # Netlify skips the build when this command exits 0, i.e. when nothing differs.
-  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- site/ netlify.toml"
+  # Both checks must agree: the build cache can already hold this commit (a Deploy
+  # Preview of the same commit shares it), so the cache diff alone can wrongly say "no change".
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- site/ netlify.toml && git diff --quiet HEAD^ HEAD -- site/ netlify.toml"
